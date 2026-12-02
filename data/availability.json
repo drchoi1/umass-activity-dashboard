@@ -963,38 +963,38 @@
   },
   "2026-12-02": {
     "Pilates 60|4:15pm": {
-      "availability": "No spots available",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Pilates 60|6:30pm": {
       "availability": "No spots available",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Zumba 60|5:15pm": {
-      "availability": "19 Spots available",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Vinyasa Yoga 60|6:30pm": {
-      "availability": "12 Spots available",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "availability": "3 Spots available",
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     }
   },
   "2026-12-03": {
     "Pilates 60|3:30pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Pilates 60|6:00pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Zumba 60|5:45pm": {
-      "availability": "Availability unavailable",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "availability": "26 Spots available",
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     },
     "Slow Flow Yoga 60|4:00pm": {
-      "availability": "22 Spots available",
-      "checked_at": "2026-12-02T06:44:41.732417-05:00"
+      "availability": "15 Spots available",
+      "checked_at": "2026-12-02T17:39:53.228099-05:00"
     }
   }
 }
