@@ -1045,34 +1045,52 @@
   },
   "2026-12-08": {
     "Vinyasa Yoga 60|6:45pm": {
-      "availability": "16 Spots available",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "availability": "14 Spots available",
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     },
     "Pilates 60|4:30pm": {
       "availability": "No spots available",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     },
     "Pilates 60|8:00pm": {
       "availability": "No spots available",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     }
   },
   "2026-12-09": {
     "Pilates 60|4:15pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     },
     "Pilates 60|6:30pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     },
     "Zumba 60|5:15pm": {
       "availability": "30 Spots available",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     },
     "Vinyasa Yoga 60|6:30pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-07T21:55:45.197030-05:00"
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
+    }
+  },
+  "2026-12-10": {
+    "Pilates 60|3:30pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
+    },
+    "Pilates 60|6:00pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
+    },
+    "Zumba 60|5:45pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
+    },
+    "Slow Flow Yoga 60|4:00pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2026-12-08T06:49:25.451763-05:00"
     }
   }
 }
