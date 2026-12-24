@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:33:02.204749-05:00",
-  "fitness_error": null,
+  "updated_at": "2026-12-24T02:20:05.930167-05:00",
+  "fitness_error": "Fitness parser returned too few selected classes",
   "skating_error": null,
   "fitness_classes": 21
 }
