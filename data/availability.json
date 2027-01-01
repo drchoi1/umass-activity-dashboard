@@ -1384,7 +1384,25 @@
   "2027-01-02": {
     "Pilates 60|3:00pm": {
       "availability": "Availability unavailable",
-      "checked_at": "2026-12-31T15:30:08.120203-05:00"
+      "checked_at": "2027-01-01T03:05:05.854887-05:00"
+    }
+  },
+  "2027-01-03": {
+    "Pilates 60|2:45pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2027-01-01T03:05:05.854887-05:00"
+    },
+    "Pilates 60|4:15pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2027-01-01T03:05:05.854887-05:00"
+    },
+    "Vinyasa Yoga 60|12:15pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2027-01-01T03:05:05.854887-05:00"
+    },
+    "Zumba 60|5:30pm": {
+      "availability": "Availability unavailable",
+      "checked_at": "2027-01-01T03:05:05.854887-05:00"
     }
   }
 }
